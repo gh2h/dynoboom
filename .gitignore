@@ -1,0 +1,67 @@
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*~
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# Compiled and Build Files
+*.pyc
+*.pyo
+__pycache__/
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.class
+*.o
+*.obj
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Dependencies
+node_modules/
+vendor/
+venv/
+env/
+.env
+.venv
+
+# Package Manager Files
+package-lock.json
+yarn.lock
+Pipfile.lock
+
+# Temporary Files
+*.tmp
+*.temp
+tmp/
+temp/
+.cache/
+
+# Game-specific
+saves/
+screenshots/
+replays/
